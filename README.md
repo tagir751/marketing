@@ -36,7 +36,7 @@
 
 ## Документы
 
-В `main` сейчас 32 файла в корне и рабочих папках, плюс 7 файлов готового комплекта в папке [AVITO/](AVITO/). Начинать с [00_STATUS.md](00_STATUS.md).
+В `main` сейчас 32 файла в корне и рабочих папках, плюс 10 файлов комплекта коммерческого запуска в папке [AVITO/](AVITO/). Начинать с [00_STATUS.md](00_STATUS.md).
 
 - [00_STATUS.md](00_STATUS.md) — простая точка входа: подтверждённые факты, неутверждённые рекомендации, индекс файлов, приватность и текущий главный шаг.
 
@@ -78,10 +78,17 @@
 - [SALES_ASSETS/08_NETWORKING_AND_PARTNER_SCRIPTS.md](SALES_ASSETS/08_NETWORKING_AND_PARTNER_SCRIPTS.md) — сценарии знакомств и партнёрских обращений.
 
 ### Реклама на Авито
-- [AVITO/](AVITO/) — **Реклама на Авито — готовый комплект:** текст по полям, инструкция и 4 картинки.
+- [AVITO/](AVITO/) — **Реклама на Авито — комплект для коммерческого запуска:** текст объявления, обновлённые слайды 1–2, демонстрационная карта задачи, сценарий от чата до оплаты и план теста на 14 дней.
   - [AVITO/README.md](AVITO/README.md) — обзор комплекта, ссылки на скачивание и предпросмотр картинок.
-  - [AVITO/AVITO_OBYAVLENIE_GOTOVO.md](AVITO/AVITO_OBYAVLENIE_GOTOVO.md) — текст объявления по полям формы, пошаговое размещение и первый ответ в чате.
+  - [AVITO/AVITO_OBYAVLENIE_GOTOVO.md](AVITO/AVITO_OBYAVLENIE_GOTOVO.md) — текст объявления по полям формы и пошаговое размещение.
   - [AVITO/AVITO_OBYAVLENIE_GOTOVO.txt](AVITO/AVITO_OBYAVLENIE_GOTOVO.txt) — тот же текст обычным текстом для копирования.
+  - [AVITO/01_oblozhka_diagnostika_ii.png](AVITO/01_oblozhka_diagnostika_ii.png) — слайд 1, обновлённая обложка: диагностика одной рабочей задачи.
+  - [AVITO/02_komu_podhodit.png](AVITO/02_komu_podhodit.png) — слайд 2, обновлён: три основных сегмента.
+  - [AVITO/03_chto_poluchite.png](AVITO/03_chto_poluchite.png) — слайд 3: что вы получите.
+  - [AVITO/04_kak_prohodit.png](AVITO/04_kak_prohodit.png) — слайд 4: как проходит работа.
+  - [AVITO/DEMO_KARTA_ZADACHI_REMONTSERVIS.md](AVITO/DEMO_KARTA_ZADACHI_REMONTSERVIS.md) — демонстрационная карта задачи на синтетических данных (не кейс).
+  - [AVITO/CHAT_TO_PAYMENT_SCRIPT.md](AVITO/CHAT_TO_PAYMENT_SCRIPT.md) — сценарий от чата до оплаты разбора и перехода к пилоту.
+  - [AVITO/AVITO_14_DAY_TEST_PLAN.md](AVITO/AVITO_14_DAY_TEST_PLAN.md) — план теста на 14 дней и целевая модель на январь 2027.
 
 ## Правила работы с фактами
 
