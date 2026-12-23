@@ -36,7 +36,7 @@
 
 ## Документы
 
-В `main` сейчас 32 файла. Начинать с [00_STATUS.md](00_STATUS.md).
+В `main` сейчас 32 файла в корне и рабочих папках, плюс 7 файлов готового комплекта в папке [AVITO/](AVITO/). Начинать с [00_STATUS.md](00_STATUS.md).
 
 - [00_STATUS.md](00_STATUS.md) — простая точка входа: подтверждённые факты, неутверждённые рекомендации, индекс файлов, приватность и текущий главный шаг.
 
@@ -76,6 +76,12 @@
 - [SALES_ASSETS/06_COMMERCIAL_PROPOSAL_STRUCTURE.md](SALES_ASSETS/06_COMMERCIAL_PROPOSAL_STRUCTURE.md) — структура коммерческого предложения.
 - [SALES_ASSETS/07_OBJECTION_RESPONSES.md](SALES_ASSETS/07_OBJECTION_RESPONSES.md) — ответы на возражения.
 - [SALES_ASSETS/08_NETWORKING_AND_PARTNER_SCRIPTS.md](SALES_ASSETS/08_NETWORKING_AND_PARTNER_SCRIPTS.md) — сценарии знакомств и партнёрских обращений.
+
+### Реклама на Авито
+- [AVITO/](AVITO/) — **Реклама на Авито — готовый комплект:** текст по полям, инструкция и 4 картинки.
+  - [AVITO/README.md](AVITO/README.md) — обзор комплекта, ссылки на скачивание и предпросмотр картинок.
+  - [AVITO/AVITO_OBYAVLENIE_GOTOVO.md](AVITO/AVITO_OBYAVLENIE_GOTOVO.md) — текст объявления по полям формы, пошаговое размещение и первый ответ в чате.
+  - [AVITO/AVITO_OBYAVLENIE_GOTOVO.txt](AVITO/AVITO_OBYAVLENIE_GOTOVO.txt) — тот же текст обычным текстом для копирования.
 
 ## Правила работы с фактами
 

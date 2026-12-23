@@ -3,7 +3,7 @@
 **Обновлено:** 23.12.2026  
 **Назначение:** одна понятная точка входа для Тагира и маркетингового агента Grok.
 
-В ветке `main` сейчас **32 файла**. Все рабочие документы, которые уже созданы, лежат в репозитории и перечислены в индексе ниже.
+В ветке `main` сейчас **32 файла**, а также папка [AVITO/](AVITO/) с готовым комплектом объявления (7 файлов). **23.12.2026:** [PR #3](https://github.com/tagir751/marketing/pull/3) с правками по аудиту влит в `main`; готовый к размещению комплект объявления на Авито опубликован в папке [AVITO/](AVITO/). Объявление на Авито ещё не размещено. Все рабочие документы, которые уже созданы, лежат в репозитории и перечислены в индексе ниже.
 
 ---
 
@@ -39,7 +39,7 @@
 
 ## Актуальный индекс файлов
 
-Все 32 файла ниже есть в `main`.
+Все 32 файла ниже и файлы папки `AVITO/` есть в `main`.
 
 ### Точка входа и исходные документы
 - [README.md](README.md) — назначение проекта, принцип, критерий готовности к 15.01.2027 и индекс документов.
@@ -82,6 +82,12 @@
 - [SALES_ASSETS/06_COMMERCIAL_PROPOSAL_STRUCTURE.md](SALES_ASSETS/06_COMMERCIAL_PROPOSAL_STRUCTURE.md) — структура коммерческого предложения.
 - [SALES_ASSETS/07_OBJECTION_RESPONSES.md](SALES_ASSETS/07_OBJECTION_RESPONSES.md) — ответы на возражения.
 - [SALES_ASSETS/08_NETWORKING_AND_PARTNER_SCRIPTS.md](SALES_ASSETS/08_NETWORKING_AND_PARTNER_SCRIPTS.md) — сценарии знакомств и партнёрских обращений.
+
+### Реклама на Авито
+- [AVITO/README.md](AVITO/README.md) — готовый комплект для публикации на Авито: текст по полям, инструкция и 4 картинки.
+- [AVITO/AVITO_OBYAVLENIE_GOTOVO.md](AVITO/AVITO_OBYAVLENIE_GOTOVO.md) — текст объявления в Markdown.
+- [AVITO/AVITO_OBYAVLENIE_GOTOVO.txt](AVITO/AVITO_OBYAVLENIE_GOTOVO.txt) — текст объявления обычным текстом.
+- Картинки: [№1 обложка](AVITO/01_oblozhka_diagnostika_ii.png), [№2 кому подойдёт](AVITO/02_komu_podhodit.png), [№3 что вы получите](AVITO/03_chto_poluchite.png), [№4 как проходит работа](AVITO/04_kak_prohodit.png).
 
 ---
 
