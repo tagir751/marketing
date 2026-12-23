@@ -36,20 +36,46 @@
 
 ## Документы
 
-- [00_STATUS.md](00_STATUS.md) — простая точка входа: что уже есть, что сообщил Grok и что пока не сохранено.
+В `main` сейчас 32 файла. Начинать с [00_STATUS.md](00_STATUS.md).
 
-- 01_FOUNDER_CONTEXT.md — исходные сведения о Тагире и границы достоверности.
-- 02_GROK_MARKETING_AGENT.md — инструкции для маркетингового агента Grok.
-- 03_FIRST_ASSIGNMENT.md — стартовое поручение агенту.
-- 04_LAUNCH_PLAN_TO_2027-01-15.md — план работ и критерии по датам.
-- 05_SALES_TOOLKIT_SPEC.md — комплект коммерческих инструментов, который нужно разработать.
-- 06_MARKET_SIGNALS_2026-12-23.md — предварительные рыночные сигналы и источники для перепроверки.
-- 07_START_MESSAGE_TO_GROK.md — первое сообщение новому агенту.
-- 08_CONNECT_GROK.md — порядок подключения и проверки.
-- 09_PROFESSIONAL_IDENTITY_HYPOTHESIS.md — более широкая профессиональная рамка «архитектор развития человеческого и организационного потенциала»; её нужно проверить коммерчески, а не принимать за готовый титул.
+- [00_STATUS.md](00_STATUS.md) — простая точка входа: подтверждённые факты, неутверждённые рекомендации, индекс файлов, приватность и текущий главный шаг.
+
+- [01_FOUNDER_CONTEXT.md](01_FOUNDER_CONTEXT.md) — исходные сведения о Тагире и границы достоверности.
+- [02_GROK_MARKETING_AGENT.md](02_GROK_MARKETING_AGENT.md) — инструкции для маркетингового агента Grok.
+- [03_FIRST_ASSIGNMENT.md](03_FIRST_ASSIGNMENT.md) — стартовое поручение агенту.
+- [04_LAUNCH_PLAN_TO_2027-01-15.md](04_LAUNCH_PLAN_TO_2027-01-15.md) — план работ и критерии по датам.
+- [05_SALES_TOOLKIT_SPEC.md](05_SALES_TOOLKIT_SPEC.md) — комплект коммерческих инструментов, который нужно разработать.
+- [06_MARKET_SIGNALS_2026-12-23.md](06_MARKET_SIGNALS_2026-12-23.md) — предварительные рыночные сигналы и источники для перепроверки.
+- [07_START_MESSAGE_TO_GROK.md](07_START_MESSAGE_TO_GROK.md) — первое сообщение новому агенту.
+- [08_CONNECT_GROK.md](08_CONNECT_GROK.md) — порядок подключения и проверки.
+- [09_PROFESSIONAL_IDENTITY_HYPOTHESIS.md](09_PROFESSIONAL_IDENTITY_HYPOTHESIS.md) — более широкая профессиональная рамка «архитектор развития человеческого и организационного потенциала»; её нужно проверить коммерчески, а не принимать за готовый титул.
 - [10_AGENT_OUTPUT_PROTOCOL.md](10_AGENT_OUTPUT_PROTOCOL.md) — обязательные правила, как Grok должен показывать результаты, ссылки, рекомендации и вопросы.
 - [11_AUDIT_FIRST_GROK_REPORT_2026-12-23.md](11_AUDIT_FIRST_GROK_REPORT_2026-12-23.md) — независимый разбор первого ответа Grok и перечень исправлений.
 - [12_MARKET_ENTRY_FROM_ZERO.md](12_MARKET_ENTRY_FROM_ZERO.md) — пошаговая стратегия поиска клиентов с нуля, локальные и онлайн-каналы, деловые сообщества, партнёры, Авито и правила работы с лидами.
+
+### Решения, оффер и сегменты
+- [DECISIONS.md](DECISIONS.md) — реестр решений в четырёх статусах.
+- [EXPERIMENTS.md](EXPERIMENTS.md) — проверка спроса и метрики на январь–февраль 2027.
+- [ICP_AND_SEGMENTS.md](ICP_AND_SEGMENTS.md) — сравнение групп покупателей и выбор первого коммерческого теста.
+- [OFFERS.md](OFFERS.md) — диагностический разбор и ограниченный пилот: результат, границы, цена и экономика.
+- [POSITIONING.md](POSITIONING.md) — рабочие варианты позиционирования.
+- [PROOF_BANK.md](PROOF_BANK.md) — обезличенный реестр доказательств.
+
+### Исследования и план
+- [research/competitors_2026-12-23.md](research/competitors_2026-12-23.md) — выборка из 19 предложений конкурентов.
+- [research/local_organizations_map_2026-12-23.md](research/local_organizations_map_2026-12-23.md) — база 36 кандидатов для проверки (не подтверждённые лиды и не клиенты).
+- [research/local_communities_and_events_2026-12-23.md](research/local_communities_and_events_2026-12-23.md) — площадки, сообщества, партнёры и события для знакомств.
+- [ACTION_PLAN_7_DAYS_2026-12-24_TO_12-30.md](ACTION_PLAN_7_DAYS_2026-12-24_TO_12-30.md) — план действий на 24–30.12.2026 и карточка первого дня.
+
+### Комплект продаж (черновики)
+- [SALES_ASSETS/01_SELF_PRESENTATION_30S_90S.md](SALES_ASSETS/01_SELF_PRESENTATION_30S_90S.md) — самопрезентация на 30 и 90 секунд.
+- [SALES_ASSETS/02_SERVICE_ONE_PAGER.md](SALES_ASSETS/02_SERVICE_ONE_PAGER.md) — описание услуги на одну страницу.
+- [SALES_ASSETS/03_FIRST_MEETING_SCRIPT.md](SALES_ASSETS/03_FIRST_MEETING_SCRIPT.md) — сценарий первой встречи.
+- [SALES_ASSETS/04_DISCOVERY_QUESTIONS.md](SALES_ASSETS/04_DISCOVERY_QUESTIONS.md) — вопросы, квалификация, проверка реализуемости.
+- [SALES_ASSETS/05_FIRST_CONTACT_MESSAGE.md](SALES_ASSETS/05_FIRST_CONTACT_MESSAGE.md) — сообщение для первого контакта.
+- [SALES_ASSETS/06_COMMERCIAL_PROPOSAL_STRUCTURE.md](SALES_ASSETS/06_COMMERCIAL_PROPOSAL_STRUCTURE.md) — структура коммерческого предложения.
+- [SALES_ASSETS/07_OBJECTION_RESPONSES.md](SALES_ASSETS/07_OBJECTION_RESPONSES.md) — ответы на возражения.
+- [SALES_ASSETS/08_NETWORKING_AND_PARTNER_SCRIPTS.md](SALES_ASSETS/08_NETWORKING_AND_PARTNER_SCRIPTS.md) — сценарии знакомств и партнёрских обращений.
 
 ## Правила работы с фактами
 
